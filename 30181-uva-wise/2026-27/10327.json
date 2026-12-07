@@ -867,7 +867,7 @@
                         "Photo": null,
                         "PersonId": ""
                     },
-                    "Value": "32.54"
+                    "Value": "31.24"
                 },
                 {
                     "Player": {
@@ -1068,7 +1068,7 @@
                             "Name": "M. NIENABER",
                             "Position": "G",
                             "CurrentlyInGame": "",
-                            "Minutes": "22",
+                            "Minutes": "21",
                             "Fgam": "1-3",
                             "ShootingPercentage": "33.3%",
                             "Tpam": "0-2",
@@ -1085,8 +1085,8 @@
                             "PersonalFouls": "3",
                             "TechnicalFouls": "0",
                             "Efficiency": "1.0",
-                            "UsagePercentage": "14.57",
-                            "PointsPerMinute": ".091",
+                            "UsagePercentage": "15.27",
+                            "PointsPerMinute": ".095",
                             "Points": "2",
                             "PersonId": ""
                         },
@@ -1284,7 +1284,7 @@
                             "Name": "S. HIGGINS",
                             "Position": "F",
                             "CurrentlyInGame": "",
-                            "Minutes": "24",
+                            "Minutes": "25",
                             "Fgam": "5-15",
                             "ShootingPercentage": "33.3%",
                             "Tpam": "1-7",
@@ -1301,8 +1301,8 @@
                             "PersonalFouls": "1",
                             "TechnicalFouls": "0",
                             "Efficiency": "11.0",
-                            "UsagePercentage": "32.54",
-                            "PointsPerMinute": ".583",
+                            "UsagePercentage": "31.24",
+                            "PointsPerMinute": ".560",
                             "Points": "14",
                             "PersonId": ""
                         }
@@ -6251,12 +6251,28 @@
                     "UniformNumber": "12",
                     "Photo": null,
                     "PersonId": ""
+                },
+                {
+                    "Team": "HomeTeam",
+                    "FirstName": "Ella",
+                    "LastName": "Karst",
+                    "UniformNumber": "02",
+                    "Photo": null,
+                    "PersonId": ""
+                },
+                {
+                    "Team": "HomeTeam",
+                    "FirstName": "Shelby",
+                    "LastName": "Higgins",
+                    "UniformNumber": "22",
+                    "Photo": null,
+                    "PersonId": ""
                 }
             ],
             "Team": "HomeTeam",
-            "Narrative": "00 Mia Nienaber OUT; 01 Gabrielle Crawley OUT; 03 Kyndra West IN; 12 Jalie Ruehling IN",
+            "Narrative": "00 Mia Nienaber OUT; 01 Gabrielle Crawley OUT; 03 Kyndra West IN; 12 Jalie Ruehling IN; 02 Ella Karst OUT; 22 Shelby Higgins IN",
             "Context": "",
-            "Id": "182+1BCE24B0",
+            "Id": "182+808CBA24",
             "Type": "SUBS",
             "Action": "SUBS",
             "Period": 2,
@@ -6331,7 +6347,7 @@
             "Team": "VisitingTeam",
             "Narrative": "15 Marykate Kent FT MISS",
             "Context": "",
-            "Id": "189+2844A9EA",
+            "Id": "191+32BB7A00",
             "Type": "FT",
             "Action": "MISS",
             "Period": 2,
@@ -6352,7 +6368,7 @@
             "Team": "HomeTeam",
             "Narrative": "12 Jalie Ruehling DEF. REBOUND (6 Reb, 4 Def)",
             "Context": "",
-            "Id": "190+6C340BC5",
+            "Id": "192+CC15666B",
             "Type": "DEF",
             "Action": "REBOUND",
             "Period": 2,
@@ -6373,7 +6389,7 @@
             "Team": "HomeTeam",
             "Narrative": "24 Alissa Cheek TURNOVER (1 TO)",
             "Context": "",
-            "Id": "191+541C8D4E",
+            "Id": "193+F5613A18",
             "Type": "TURNOVER",
             "Action": "TURNOVER",
             "Period": 2,
@@ -6394,32 +6410,11 @@
             "Team": "VisitingTeam",
             "Narrative": "02 Monasia Clinkscales STEAL (1 Stl)",
             "Context": "",
-            "Id": "192+2D3A002A",
+            "Id": "194+176DF870",
             "Type": "STEAL",
             "Action": "STEAL",
             "Period": 2,
             "ClockSeconds": 185,
-            "Coordinate": null,
-            "Score": null
-        },
-        {
-            "Player": {
-                "Team": "HomeTeam",
-                "FirstName": "Shelby",
-                "LastName": "Higgins",
-                "UniformNumber": "22",
-                "Photo": null,
-                "PersonId": ""
-            },
-            "InvolvedPlayers": [],
-            "Team": "HomeTeam",
-            "Narrative": "22 Shelby Higgins FOUL (1 PF)",
-            "Context": "",
-            "Id": "193+76BB8182",
-            "Type": "FOUL",
-            "Action": "FOUL",
-            "Period": 2,
-            "ClockSeconds": 174,
             "Coordinate": null,
             "Score": null
         },
@@ -6436,7 +6431,7 @@
             "Team": "VisitingTeam",
             "Narrative": "02 Monasia Clinkscales FT GOOD (5 Pt)",
             "Context": "",
-            "Id": "194+4B48DC46",
+            "Id": "195+77F0F4BB",
             "Type": "FT",
             "Action": "GOOD",
             "Period": 2,
@@ -6460,7 +6455,7 @@
             "Team": "VisitingTeam",
             "Narrative": "02 Monasia Clinkscales FT GOOD (6 Pt)",
             "Context": "",
-            "Id": "195+77F0E0F4",
+            "Id": "196+602C7CFF",
             "Type": "FT",
             "Action": "GOOD",
             "Period": 2,
@@ -6474,28 +6469,19 @@
         {
             "Player": {
                 "Team": "HomeTeam",
-                "FirstName": "Ella",
-                "LastName": "Karst",
-                "UniformNumber": "02",
+                "FirstName": "Shelby",
+                "LastName": "Higgins",
+                "UniformNumber": "22",
                 "Photo": null,
                 "PersonId": ""
             },
-            "InvolvedPlayers": [
-                {
-                    "Team": "HomeTeam",
-                    "FirstName": "Shelby",
-                    "LastName": "Higgins",
-                    "UniformNumber": "22",
-                    "Photo": null,
-                    "PersonId": ""
-                }
-            ],
+            "InvolvedPlayers": [],
             "Team": "HomeTeam",
-            "Narrative": "02 Ella Karst OUT; 22 Shelby Higgins IN",
+            "Narrative": "22 Shelby Higgins FOUL (1 PF)",
             "Context": "",
-            "Id": "196+F87A1AC2",
-            "Type": "SUBS",
-            "Action": "SUBS",
+            "Id": "197+66493F76",
+            "Type": "FOUL",
+            "Action": "FOUL",
             "Period": 2,
             "ClockSeconds": 174,
             "Coordinate": null,

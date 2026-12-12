@@ -204,7 +204,18 @@
                         "Photo": null,
                         "PersonId": ""
                     },
-                    "Value": "19"
+                    "Value": "18"
+                },
+                {
+                    "Player": {
+                        "Team": "VisitingTeam",
+                        "FirstName": "Kaity",
+                        "LastName": "Haan",
+                        "UniformNumber": "00",
+                        "Photo": null,
+                        "PersonId": ""
+                    },
+                    "Value": "12"
                 },
                 {
                     "Player": {
@@ -216,17 +227,6 @@
                         "PersonId": ""
                     },
                     "Value": "12"
-                },
-                {
-                    "Player": {
-                        "Team": "VisitingTeam",
-                        "FirstName": "Kaity",
-                        "LastName": "Haan",
-                        "UniformNumber": "00",
-                        "Photo": null,
-                        "PersonId": ""
-                    },
-                    "Value": "11"
                 },
                 {
                     "Player": {
@@ -458,7 +458,7 @@
                         "Photo": null,
                         "PersonId": ""
                     },
-                    "Value": "14.0"
+                    "Value": "16.0"
                 },
                 {
                     "Player": {
@@ -474,17 +474,6 @@
                 {
                     "Player": {
                         "Team": "VisitingTeam",
-                        "FirstName": "Mylah",
-                        "LastName": "Lewis",
-                        "UniformNumber": "03",
-                        "Photo": null,
-                        "PersonId": ""
-                    },
-                    "Value": "12.0"
-                },
-                {
-                    "Player": {
-                        "Team": "VisitingTeam",
                         "FirstName": "Abi",
                         "LastName": "James",
                         "UniformNumber": "20",
@@ -492,6 +481,17 @@
                         "PersonId": ""
                     },
                     "Value": "11.0"
+                },
+                {
+                    "Player": {
+                        "Team": "VisitingTeam",
+                        "FirstName": "Mylah",
+                        "LastName": "Lewis",
+                        "UniformNumber": "03",
+                        "Photo": null,
+                        "PersonId": ""
+                    },
+                    "Value": "10.0"
                 }
             ],
             "Usage Percentage": [
@@ -1929,9 +1929,9 @@
         "VisitingTeam": {
             "TopPerformer": {
                 "Team": "VisitingTeam",
-                "FirstName": "Mylah",
-                "LastName": "Lewis",
-                "UniformNumber": "03",
+                "FirstName": "Tatum",
+                "LastName": "Tamashiro",
+                "UniformNumber": "11",
                 "Photo": null,
                 "PersonId": ""
             },
@@ -2141,8 +2141,8 @@
                             "ShootingPercentage": "33.3%",
                             "Tpam": "0-0",
                             "Tppercentage": "0.0%",
-                            "Ftma": "1-4",
-                            "Ftp": "25.0%",
+                            "Ftma": "2-4",
+                            "Ftp": "50.0%",
                             "TotalRebounds": "12",
                             "OffensiveRebounds": "7",
                             "DefensiveRebounds": "5",
@@ -2152,10 +2152,10 @@
                             "Steals": "1",
                             "PersonalFouls": "4",
                             "TechnicalFouls": "0",
-                            "Efficiency": "14.0",
+                            "Efficiency": "16.0",
                             "UsagePercentage": "22.08",
-                            "PointsPerMinute": ".324",
-                            "Points": "11",
+                            "PointsPerMinute": ".353",
+                            "Points": "12",
                             "PersonId": ""
                         },
                         {
@@ -2168,8 +2168,8 @@
                             "ShootingPercentage": "35.7%",
                             "Tpam": "3-6",
                             "Tppercentage": "50.0%",
-                            "Ftma": "6-7",
-                            "Ftp": "85.7%",
+                            "Ftma": "5-7",
+                            "Ftp": "71.4%",
                             "TotalRebounds": "2",
                             "OffensiveRebounds": "1",
                             "DefensiveRebounds": "1",
@@ -2179,10 +2179,10 @@
                             "Steals": "4",
                             "PersonalFouls": "2",
                             "TechnicalFouls": "0",
-                            "Efficiency": "12.0",
+                            "Efficiency": "10.0",
                             "UsagePercentage": "22.25",
-                            "PointsPerMinute": ".528",
-                            "Points": "19",
+                            "PointsPerMinute": ".500",
+                            "Points": "18",
                             "PersonId": ""
                         },
                         {
@@ -2504,7 +2504,7 @@
                     "Steals": "14",
                     "PointsOffTurnovers": "18",
                     "PointsInPaint": "22",
-                    "PointsOffSecondChance": "20",
+                    "PointsOffSecondChance": "21",
                     "PersonalFouls": "21",
                     "TechnicalFouls": "1",
                     "Possession": "0",
@@ -2719,7 +2719,7 @@
                         "Steals": "7",
                         "PointsOffTurnovers": "7",
                         "PointsInPaint": "6",
-                        "PointsOffSecondChance": "4",
+                        "PointsOffSecondChance": "5",
                         "PersonalFouls": "6",
                         "TechnicalFouls": "0",
                         "Possession": "0",
@@ -5585,29 +5585,18 @@
             },
             "InvolvedPlayers": [],
             "Team": "VisitingTeam",
-            "Narrative": "00 Kaity Haan FT MISS",
+            "Narrative": "00 Kaity Haan FT GOOD (3 Pt)",
             "Context": "",
-            "Id": "150+CFB7003E",
+            "Id": "150+569798D9",
             "Type": "FT",
-            "Action": "MISS",
+            "Action": "GOOD",
             "Period": 2,
             "ClockSeconds": 495,
             "Coordinate": null,
-            "Score": null
-        },
-        {
-            "Player": null,
-            "InvolvedPlayers": [],
-            "Team": "VisitingTeam",
-            "Narrative": "Cal St. San Marcos REBOUND",
-            "Context": "",
-            "Id": "151+8700D05C",
-            "Type": "DEADB",
-            "Action": "REBOUND",
-            "Period": 2,
-            "ClockSeconds": 495,
-            "Coordinate": null,
-            "Score": null
+            "Score": {
+                "HomeTeam": 17,
+                "VisitingTeam": 12
+            }
         },
         {
             "Player": {
@@ -5622,7 +5611,7 @@
             "Team": "VisitingTeam",
             "Narrative": "00 Kaity Haan FT MISS",
             "Context": "",
-            "Id": "152+E9FCCFE0",
+            "Id": "151+F5D31F2B",
             "Type": "FT",
             "Action": "MISS",
             "Period": 2,
@@ -5643,7 +5632,7 @@
             "Team": "HomeTeam",
             "Narrative": "03 Aloha Akaka DEF. REBOUND (2 Reb, 2 Def)",
             "Context": "",
-            "Id": "153+88A72118",
+            "Id": "152+873824C5",
             "Type": "DEF",
             "Action": "REBOUND",
             "Period": 2,
@@ -5664,7 +5653,7 @@
             "Team": "HomeTeam",
             "Narrative": "03 Aloha Akaka TURNOVER (1 TO)",
             "Context": "",
-            "Id": "154+612B426A",
+            "Id": "153+7AF07A9D",
             "Type": "TURNOVER",
             "Action": "TURNOVER",
             "Period": 2,
@@ -5685,7 +5674,7 @@
             "Team": "VisitingTeam",
             "Narrative": "03 Mylah Lewis STEAL (2 Stl)",
             "Context": "",
-            "Id": "155+35FE6EE7",
+            "Id": "154+2B81EEDA",
             "Type": "STEAL",
             "Action": "STEAL",
             "Period": 2,
@@ -5706,7 +5695,7 @@
             "Team": "HomeTeam",
             "Narrative": "02 Lailah Carey FOUL (1 PF)",
             "Context": "",
-            "Id": "156+7A65587F",
+            "Id": "155+8983E544",
             "Type": "FOUL",
             "Action": "FOUL",
             "Period": 2,
@@ -5736,9 +5725,30 @@
             "Team": "VisitingTeam",
             "Narrative": "32 Joy Omishakin OUT; 11 Tatum Tamashiro IN",
             "Context": "",
-            "Id": "157+85247E9E",
+            "Id": "156+8F0099AB",
             "Type": "SUBS",
             "Action": "SUBS",
+            "Period": 2,
+            "ClockSeconds": 477,
+            "Coordinate": null,
+            "Score": null
+        },
+        {
+            "Player": {
+                "Team": "VisitingTeam",
+                "FirstName": "Mylah",
+                "LastName": "Lewis",
+                "UniformNumber": "03",
+                "Photo": null,
+                "PersonId": ""
+            },
+            "InvolvedPlayers": [],
+            "Team": "VisitingTeam",
+            "Narrative": "03 Mylah Lewis FT MISS",
+            "Context": "",
+            "Id": "158+823BAFC2",
+            "Type": "FT",
+            "Action": "MISS",
             "Period": 2,
             "ClockSeconds": 477,
             "Coordinate": null,
@@ -5765,7 +5775,7 @@
             "Coordinate": null,
             "Score": {
                 "HomeTeam": 17,
-                "VisitingTeam": 12
+                "VisitingTeam": 13
             }
         },
         {
@@ -5789,32 +5799,22 @@
             "Coordinate": null,
             "Score": {
                 "HomeTeam": 17,
-                "VisitingTeam": 13
+                "VisitingTeam": 14
             }
         },
         {
-            "Player": {
-                "Team": "VisitingTeam",
-                "FirstName": "Mylah",
-                "LastName": "Lewis",
-                "UniformNumber": "03",
-                "Photo": null,
-                "PersonId": ""
-            },
+            "Player": null,
             "InvolvedPlayers": [],
             "Team": "VisitingTeam",
-            "Narrative": "03 Mylah Lewis FT GOOD (8 Pt)",
+            "Narrative": "Cal St. San Marcos REBOUND",
             "Context": "",
-            "Id": "161+7DA7D319",
-            "Type": "FT",
-            "Action": "GOOD",
+            "Id": "161+C0ADE020",
+            "Type": "DEADB",
+            "Action": "REBOUND",
             "Period": 2,
             "ClockSeconds": 477,
             "Coordinate": null,
-            "Score": {
-                "HomeTeam": 17,
-                "VisitingTeam": 14
-            }
+            "Score": null
         },
         {
             "Player": {
@@ -6710,9 +6710,9 @@
             },
             "InvolvedPlayers": [],
             "Team": "VisitingTeam",
-            "Narrative": "03 Mylah Lewis LAYUP GOOD (10 Pt)",
+            "Narrative": "03 Mylah Lewis LAYUP GOOD (9 Pt)",
             "Context": "",
-            "Id": "213+9BA828C5",
+            "Id": "213+91D79C3B",
             "Type": "LAYUP",
             "Action": "GOOD",
             "Period": 2,
@@ -7290,9 +7290,9 @@
             },
             "InvolvedPlayers": [],
             "Team": "VisitingTeam",
-            "Narrative": "00 Kaity Haan FT GOOD (3 Pt)",
+            "Narrative": "00 Kaity Haan FT GOOD (4 Pt)",
             "Context": "",
-            "Id": "246+F51334D0",
+            "Id": "246+D03D630F",
             "Type": "FT",
             "Action": "GOOD",
             "Period": 2,
@@ -7407,9 +7407,9 @@
             },
             "InvolvedPlayers": [],
             "Team": "VisitingTeam",
-            "Narrative": "03 Mylah Lewis FT GOOD (11 Pt)",
+            "Narrative": "03 Mylah Lewis FT GOOD (10 Pt)",
             "Context": "",
-            "Id": "252+F18E1DAC",
+            "Id": "252+54B63FC9",
             "Type": "FT",
             "Action": "GOOD",
             "Period": 2,
@@ -7431,9 +7431,9 @@
             },
             "InvolvedPlayers": [],
             "Team": "VisitingTeam",
-            "Narrative": "03 Mylah Lewis FT GOOD (12 Pt)",
+            "Narrative": "03 Mylah Lewis FT GOOD (11 Pt)",
             "Context": "",
-            "Id": "253+8FA22D46",
+            "Id": "253+CA6DF8E9",
             "Type": "FT",
             "Action": "GOOD",
             "Period": 2,
@@ -8637,9 +8637,9 @@
             },
             "InvolvedPlayers": [],
             "Team": "VisitingTeam",
-            "Narrative": "00 Kaity Haan LAYUP GOOD (5 Pt)",
+            "Narrative": "00 Kaity Haan LAYUP GOOD (6 Pt)",
             "Context": "",
-            "Id": "320+AF3423D4",
+            "Id": "320+AF342717",
             "Type": "LAYUP",
             "Action": "GOOD",
             "Period": 3,
@@ -8729,9 +8729,9 @@
             },
             "InvolvedPlayers": [],
             "Team": "VisitingTeam",
-            "Narrative": "00 Kaity Haan JUMPER GOOD (7 Pt)",
+            "Narrative": "00 Kaity Haan JUMPER GOOD (8 Pt)",
             "Context": "",
-            "Id": "325+FD1BDBBC",
+            "Id": "325+B6AC9C03",
             "Type": "JUMPER",
             "Action": "GOOD",
             "Period": 3,
@@ -8934,9 +8934,9 @@
                 }
             ],
             "Team": "VisitingTeam",
-            "Narrative": "03 Mylah Lewis 3PTR GOOD (15 Pt); 11 Tatum Tamashiro Assist (1 Asst)",
+            "Narrative": "03 Mylah Lewis 3PTR GOOD (14 Pt); 11 Tatum Tamashiro Assist (1 Asst)",
             "Context": "",
-            "Id": "337+1E3449EB",
+            "Id": "337+5E389EF0",
             "Type": "3PTR",
             "Action": "GOOD",
             "Period": 3,
@@ -9791,9 +9791,9 @@
             },
             "InvolvedPlayers": [],
             "Team": "VisitingTeam",
-            "Narrative": "00 Kaity Haan JUMPER GOOD (9 Pt)",
+            "Narrative": "00 Kaity Haan JUMPER GOOD (10 Pt)",
             "Context": "",
-            "Id": "387+D9E413A1",
+            "Id": "387+9C7CBFAB",
             "Type": "JUMPER",
             "Action": "GOOD",
             "Period": 3,
@@ -12924,9 +12924,9 @@
                 }
             ],
             "Team": "VisitingTeam",
-            "Narrative": "03 Mylah Lewis 3PTR GOOD (18 Pt); 25 Emmi Swillie Assist (1 Asst)",
+            "Narrative": "03 Mylah Lewis 3PTR GOOD (17 Pt); 25 Emmi Swillie Assist (1 Asst)",
             "Context": "",
-            "Id": "556+B366B65B",
+            "Id": "556+7E7CFEA6",
             "Type": "3PTR",
             "Action": "GOOD",
             "Period": 4,
@@ -13130,9 +13130,9 @@
             },
             "InvolvedPlayers": [],
             "Team": "VisitingTeam",
-            "Narrative": "03 Mylah Lewis FT GOOD (19 Pt)",
+            "Narrative": "03 Mylah Lewis FT GOOD (18 Pt)",
             "Context": "",
-            "Id": "567+8D1A144F",
+            "Id": "567+E821F66A",
             "Type": "FT",
             "Action": "GOOD",
             "Period": 4,
@@ -13237,9 +13237,9 @@
             },
             "InvolvedPlayers": [],
             "Team": "VisitingTeam",
-            "Narrative": "00 Kaity Haan LAYUP GOOD (11 Pt)",
+            "Narrative": "00 Kaity Haan LAYUP GOOD (12 Pt)",
             "Context": "",
-            "Id": "572+65F32E7A",
+            "Id": "572+B59D3FEB",
             "Type": "LAYUP",
             "Action": "GOOD",
             "Period": 4,
